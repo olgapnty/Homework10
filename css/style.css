@@ -1,0 +1,22 @@
+.text_1 {
+    text-transform:capitalize;
+}
+.text_2 {
+    text-indent: 30%;
+}
+.text_3 {
+    white-space: pre-line;
+}
+.text_4 {
+    word-break: keep-all;
+}
+.text_5 {
+    word-wrap: normal;
+}
+.text_6 {
+    word-spacing: 20px;
+}
+.text_7 {
+    letter-spacing: normal;
+}
+
